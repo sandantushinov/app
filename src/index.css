@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Onest';
+  src: url('/fonts/onest-regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Onest';
+  src: url('/fonts/onest-semibold.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Prata';
+  src: url('/fonts/prata.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --forest-950: oklch(0.245 0.075 145);
+    --forest-900: oklch(0.31 0.105 145);
+    --forest-800: oklch(0.38 0.105 145);
+    --forest-700: oklch(0.46 0.105 145);
+    --paper-50: oklch(0.982 0.014 98);
+    --paper-100: oklch(0.952 0.029 98);
+    --paper-150: oklch(0.927 0.035 98);
+    --paper-200: oklch(0.889 0.035 98);
+    --ink-900: oklch(0.27 0.045 130);
+    --ink-600: oklch(0.48 0.028 110);
+    --rust-700: oklch(0.43 0.12 47);
+    --rust-100: oklch(0.93 0.043 63);
+
+    --background: var(--paper-50);
+    --foreground: var(--ink-900);
+    --card: var(--paper-50);
+    --card-foreground: var(--ink-900);
+    --popover: var(--paper-50);
+    --popover-foreground: var(--ink-900);
+    --primary: var(--forest-900);
+    --primary-foreground: var(--paper-50);
+    --secondary: var(--paper-150);
+    --secondary-foreground: var(--forest-950);
+    --muted: var(--paper-100);
+    --muted-foreground: var(--ink-600);
+    --accent: var(--paper-150);
+    --accent-foreground: var(--forest-950);
+    --destructive: var(--rust-700);
+    --destructive-foreground: var(--paper-50);
+    --border: var(--paper-200);
+    --input: var(--paper-200);
+    --ring: var(--forest-700);
+    --radius: 1rem;
+  }
+
+  * {
+    box-sizing: border-box;
+    border-color: var(--border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background: var(--paper-100);
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100dvh;
+    background: var(--paper-100);
+    color: var(--foreground);
+    font-family: 'Onest', 'Segoe UI', sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button,
+  input,
+  select {
+    font: inherit;
+  }
+
+  button {
+    color: inherit;
+  }
+
+  button,
+  a,
+  select {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    outline: 3px solid var(--forest-700);
+    outline-offset: 3px;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  h1,
+  h2,
+  h3,
+  p {
+    margin: 0;
+  }
+}

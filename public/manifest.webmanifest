@@ -1,0 +1,16 @@
+{
+  "name": "АгроЛист — проверка растений",
+  "short_name": "АгроЛист",
+  "description": "Прототип мобильного помощника для первичной оценки болезней сельскохозяйственных культур по фотографии.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f5e7",
+  "theme_color": "#064013",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
